@@ -6,7 +6,7 @@
 #include "erfinv.h"
 #include <math.h>
 
-EXTERN_C long double erfinv(long double x) {
+long double erfinv(long double x) {
 
   if (x < -1 || x > 1) {
     return NAN;
@@ -95,7 +95,7 @@ EXTERN_C long double erfinv(long double x) {
   return copysignl(num / den, x);
 }
 
-EXTERN_C long double erfinv_refine(long double x, int nr_iter) {
+long double erfinv_refine(long double x, int nr_iter) {
   const long double k = 0.8862269254527580136490837416706L; // 0.5 * sqrt(pi)
   long double y = erfinv(x);
   while (nr_iter-- > 0) {
