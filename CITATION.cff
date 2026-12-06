@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software in your work, please cite it using the metadata below."
+title: erfinv
+type: software
+authors:
+  - given-names: Lakshay
+    family-names: Garg
+    orcid: https://orcid.org/0000-0002-4127-7263
+repository-code: https://github.com/lakshayg/erfinv
+license: MIT
+version: v0.1.0
+commit: d96873ae573eae0615899d3c202b530964256093
+abstract: "A C implementation of the inverse error function using a rational approximation to the standard normal quantile function."
+keywords:
+  - inverse error function
+  - numerical methods
+  - normal distribution
+references:
+  - type: article
+    title: "Algorithm AS 241: The Percentage Points of the Normal Distribution"
+    authors:
+      - given-names: M. J.
+        family-names: Wichura
+    journal: "Journal of the Royal Statistical Society. Series C (Applied Statistics)"
+    year: 1988
+    volume: 37
+    issue: 3
+    start: 477
+    end: 484
+    doi: 10.2307/2347330
