@@ -16,8 +16,6 @@ EXTERN_C long double erfinv(long double x) {
     return -INFINITY;
   }
 
-  const long double LN2 = 6.931471805599453094172321214581e-1L;
-
   const long double A0 = 1.1975323115670912564578e0L;
   const long double A1 = 4.7072688112383978012285e1L;
   const long double A2 = 6.9706266534389598238465e2L;
@@ -81,7 +79,7 @@ EXTERN_C long double erfinv(long double x) {
     return x * num / den;
   }
 
-  long double r = sqrtl(LN2 - logl(1.0L - abs_x));
+  long double r = sqrtl(-logl(fmal(abs_x, -0.5L, 0.5L)));
 
   long double num, den;
   if (r <= 5.0L) {
