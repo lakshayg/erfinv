@@ -1,0 +1,10 @@
+find_path(MPFR_INCLUDE_DIR NAMES mpfr.h REQUIRED)
+find_library(MPFR_LIBRARY NAMES mpfr REQUIRED)
+find_path(GMP_INCLUDE_DIR NAMES gmp.h REQUIRED)
+find_library(GMP_LIBRARY NAMES gmp REQUIRED)
+
+add_executable(certify certify.c)
+target_compile_features(certify PRIVATE c_std_11)
+target_include_directories(certify PRIVATE "${MPFR_INCLUDE_DIR}" "${GMP_INCLUDE_DIR}")
+target_link_libraries(certify PRIVATE ppnd "${MPFR_LIBRARY}" "${GMP_LIBRARY}" m)
+target_compile_options(certify PRIVATE -fno-fast-math)
