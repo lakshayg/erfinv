@@ -1,3 +1,8 @@
+//
+// SPDX-FileCopyrightText: 2017-2026 Lakshay Garg
+// SPDX-License-Identifier: MIT
+//
+
 #ifndef LAKSHAYG_PPND
 #define LAKSHAYG_PPND
 

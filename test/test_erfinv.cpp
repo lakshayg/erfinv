@@ -1,11 +1,12 @@
 //
-// SPDX-FileCopyrightText: 2017-2025 Lakshay Garg
+// SPDX-FileCopyrightText: 2017-2026 Lakshay Garg
 // SPDX-License-Identifier: MIT
 //
 
 #include "erfinv.h"
 #include <cassert>
 #include <cmath>
+#include <tuple>
 #include <vector>
 
 using namespace std;

@@ -1,5 +1,5 @@
 //
-// SPDX-FileCopyrightText: 2017-2025 Lakshay Garg
+// SPDX-FileCopyrightText: 2017-2026 Lakshay Garg
 // SPDX-License-Identifier: MIT
 //
 
@@ -73,7 +73,7 @@ long double erfinv(long double x) {
   long double abs_x = fabsl(x);
 
   if (abs_x <= 0.85L) {
-    long double r = 0.180625L - 0.25L * x * x;
+    long double r = 0.25L * (0.85L + x) * (0.85L - x);
     long double num = (((((((A7 * r + A6) * r + A5) * r + A4) * r + A3) * r + A2) * r + A1) * r + A0);
     long double den = (((((((B7 * r + B6) * r + B5) * r + B4) * r + B3) * r + B2) * r + B1) * r + B0);
     return x * num / den;

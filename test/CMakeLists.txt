@@ -1,0 +1,11 @@
+add_executable(test_erfinv test_erfinv.cpp)
+target_compile_features(test_erfinv PRIVATE cxx_std_11)
+target_compile_options(test_erfinv PRIVATE -UNDEBUG)
+target_link_libraries(test_erfinv PRIVATE erfinv m)
+add_test(NAME test_erfinv COMMAND test_erfinv)
+
+add_executable(test_ppnd test_ppnd.cpp)
+target_compile_features(test_ppnd PRIVATE cxx_std_11)
+target_compile_options(test_ppnd PRIVATE -UNDEBUG)
+target_link_libraries(test_ppnd PRIVATE ppnd m)
+add_test(NAME test_ppnd COMMAND test_ppnd)
